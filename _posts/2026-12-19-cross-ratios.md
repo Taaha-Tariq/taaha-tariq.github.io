@@ -49,7 +49,7 @@ which gives us that $S=T$, as both are Möbius transformations.
 
 <div class="definition" markdown="1">
 
-Definition 2.1 (Cross Ratio). The cross ratio $$(z_1, z_2, z_3, z_4)$$ is the image of $$z_1$$ under the Möbius transformation which carries $z_2$, $z_3$, $z_4$ to $1$, $0$, $\infty$.
+Definition 2.1 (Cross Ratio). The cross ratio $(z_1, z_2, z_3, z_4)$ is the image of $z_1$ under the Möbius transformation which carries $z_2$, $z_3$, $z_4$ to $1$, $0$, $\infty$.
 
 </div>
 
@@ -87,77 +87,11 @@ $$\text{arg}(z_1,z_2,z_3,z_4) = \text{arg}\frac{z_1-z_3}{z_1-z_4} - \text{arg}\f
 
 and if the points lie on the circle, this difference of angles is $0 \text{ mod } \pi$ (inscribed-angle theorem). Similarly, for points on a line. And since the argument of the cross ratio is $0 \text{ mod } \pi$, it must be real.
 
-<div class="tikz-figure"> <script type="text/tikz" data-tex-packages='{"amsmath":""}' data-tikz-libraries="angles,quotes,calc,arrows.meta,intersections,positioning,decorations.markings"> \begin{tikzpicture}[scale=1.15, every node/.style={font=\small}] \begin{scope}
-\coordinate (A) at (155:2);
-\coordinate (B) at (45:2);
-\coordinate (C) at (-20:2);
-\coordinate (D) at (-150:2);
-
-\draw[thick] (0,0) circle (2);
-
-\draw[thick] (A)--(B)--(C)--(D)--cycle;
-
-\draw[densely dotted, thick] (A)--(C);
-\draw[densely dotted, thick] (B)--(D);
-
-\foreach \P in {A,B,C,D}
-    \fill (\P) circle (2pt);
-
-\node[above left] at (A) {$z_1$};
-\node[above right] at (B) {$z_2$};
-\node[right] at (C) {$z_3$};
-\node[below left] at (D) {$z_4$};
-
-\draw[->, thick]
-    (A) ++(-87.5:0.42)
-    arc[start angle=-87.5,end angle=-22.5,radius=0.42];
-
-\node at ($(A)+( -53:0.72)$) {$\alpha$};
-
-\draw[->, thick]
-    (B) ++(-142.5:0.42)
-    arc[start angle=-142.5,end angle=-77.5,radius=0.42];
-
-\node at ($(B)+(-110:0.72)$) {$\beta$};
-
-\end{scope} \begin{scope}[xshift=5.5cm] \coordinate (A) at (155:2); \coordinate (B) at (45:2); \coordinate (C) at (-20:2); \coordinate (D) at (-150:2);
-
-\draw[thick] (0,0) circle (2);
-
-\draw[thick] (A)--(B)--(C)--(D)--cycle;
-
-\draw[densely dotted, thick] (A)--(C);
-\draw[densely dotted, thick] (B)--(D);
-
-\foreach \P in {A,B,C,D}
-    \fill (\P) circle (2pt);
-
-\node[above left] at (A) {$z_1$};
-\node[above right] at (B) {$z_3$};
-\node[right] at (C) {$z_2$};
-\node[below left] at (D) {$z_4$};
-
-\draw[->, thick]
-    (A) ++(-87.5:0.42)
-    arc[start angle=-87.5,end angle=10.3,radius=0.42];
-
-\node at ($(A)+(-38:0.72)$) {$\alpha$};
-
-\draw[->, thick]
-    (C) ++(184.2:0.42)
-    arc[start angle=174.2,end angle=102.5,radius=0.42];
-
-\node at ($(C)+(138:0.72)$) {$-\beta$};
-
-\end{scope} \end{tikzpicture} </script>
-
-</div>
-
-Figure 1: Inscribed angles subtended by the chord joining $z_3$ and $z_4$. {: .figcaption}
+![Inscribed angles](/assets/images/fig1-inscribed-angles.png)
 
 Now, for an analytical proof, we need only show that the image of the real axis under any Möbius transformation is a circle or a straight line. Indeed, if we take any Möbius transformation $T(z) = (z, z_2, z_3, z_4)$ (established above), then this is real for precisely the image of the real axis under the transformation $T^{-1}$, as $T(T^{-1}) = I$.
 
-The values of $w=T^{-1}(z)$ for real $$z$$ satisfy the equation $T(w) = \overline{T(w)}$, and using the general representation of the Möbius transformation, we write it as;
+The values of $w=T^{-1}(z)$ for real $z$ satisfy the equation $T(w) = \overline{T(w)}$, and using the general representation of the Möbius transformation, we write it as;
 
 $$\frac{aw+b}{cw+d} = \frac{\overline{a}\overline{w} + \overline{b}}{\overline{c}\overline{w} + \overline{d}}$$
 
@@ -165,7 +99,7 @@ After cross multiplication, we get;
 
 $$(a\overline{c} - c\overline{a})\lvert w\rvert^2 + (a\overline{d}-c\overline{b})w+(b\overline{c} - d\overline{a})\overline{w} + b\overline{d} - d\overline{b} = 0$$
 
-If $a\overline{c} - c\overline{a} = 0$, then $a\overline{d} - c\overline{b}$ can't also be zero, for then $ad-bc = 0$ which isn't possible. (Assume without loss of generality $a\ne0$, for both $$c$$ and $a$ can't simulaneously be zero, then we get;
+If $a\overline{c} - c\overline{a} = 0$, then $a\overline{d} - c\overline{b}$ can't also be zero, for then $ad-bc = 0$ which isn't possible. (Assume without loss of generality $a\ne0$, for both $c$ and $a$ can't simulaneously be zero, then we get;
 
 $$\overline{a}(ad-bc) = a(\overline{a}d) - (\overline{a}c)b = a(\overline{c}b) - (a\overline{c})b = 0$$
 
@@ -226,87 +160,13 @@ $$\lvert\lambda\rvert = \lvert-(1-\lambda)\rvert + 1$$
 
 which is the exact relation. (Note that $\lambda \in (1,\infty)$ ensures that we get equality in the triangle inequality).
 
-<div class="tikz-figure"> <script type="text/tikz" data-tex-packages='{"amsmath":""}' data-tikz-libraries="angles,quotes,calc,arrows.meta,intersections,positioning,decorations.markings"> \begin{tikzpicture}[ >=Stealth, pt/.style={circle, fill=black, inner sep=1.6pt}, side/.style={thick}, diag/.style={thick, dash pattern=on 4pt off 3pt}, lab/.style={font=\small, inner sep=1pt} ] \def\R{3} \coordinate (O) at (0,0); \draw[gray!70, thick] (O) circle (\R);
+![Illustration of Ptolemy's theorem](/assets/images/fig2-ptolemy.png)
 
-\coordinate (z1) at (110:\R); \coordinate (z2) at (205:\R); \coordinate (z3) at (300:\R); \coordinate (z4) at (25:\R);
-
-\draw[side] (z1) -- (z2) -- (z3) -- (z4) -- cycle;
-
-\draw[diag, red!70!black] (z1) -- (z3); \draw[diag, blue!70!black] (z2) -- (z4);
-
-\foreach \i/\pos in {1/above left, 2/left, 3/below, 4/right}{ \node[pt] at (z\i) {}; \node[\pos] at (z\i) {$z_{\i}$}; }
-
-\node[lab] at ($(O)!1.28!($(z1)!.5!(z2)$)$) {$|z_1-z_2|$}; \node[lab] at ($(O)!1.28!($(z2)!.5!(z3)$)$) {$|z_2-z_3|$}; \node[lab] at ($(O)!1.28!($(z3)!.5!(z4)$)$) {$|z_3-z_4|$}; \node[lab] at ($(O)!1.28!($(z4)!.5!(z1)$)$) {$|z_1-z_4|$};
-
-\node[lab, red!70!black, sloped, fill=white] at ($(z1)!.22!(z3)$) {$|z_1-z_3|$}; \node[lab, blue!70!black, sloped, fill=white] at ($(z2)!.72!(z4)$) {$|z_2-z_4|$};
-
-\coordinate (P) at (intersection of z1--z3 and z2--z4); \node[pt, inner sep=1pt] at (P) {}; \node[font=\footnotesize, above right=-14pt] at (P) {$P$}; \end{tikzpicture} </script>
-
-</div>
-
-Figure 2: Ptolemy's theorem {: .figcaption}
-
-3. Symmetry
+# Symmetry
 
 The points $z$ and $\overline{z}$ are symmetric with respect to the real axis. Furthermore, we see that any Möbius transformation that carries $\mathbb{R}$ to itself carries $z$ and $\overline{z}$ to points which are again symmetric with respect to the real axis (this follows from the fact that any Möbius transformation that carries $\mathbb{R}$ to itself can be written in the general form with real coefficients, and thus the above claim becomes obvious).
 
-<div class="tikz-figure"> <script type="text/tikz" data-tex-packages='{"amsmath":""}' data-tikz-libraries="angles,quotes,calc,arrows.meta,intersections,positioning,decorations.markings"> \begin{tikzpicture}[ scale=1.05, >=Stealth, every node/.style={font=\large}, axis/.style={thick, -{Stealth[length=3mm]}}, gridline/.style={gray!25, very thin}, upper/.style={blue!80!black}, lower/.style={red!80!black}, projection/.style={dashed, thick} ]
-\draw[step=1, gridline] (-4,-3) grid (4.5,3);
-
-\draw[axis] (-4.3,0) -- (6,0)
-    node[right=5pt] {$\operatorname{Re}(z)$};
-
-\draw[axis] (0,-3.5) -- (0,3.5)
-    node[above=5pt] {$\operatorname{Im}(z)$};
-
-\node[below left] at (0,0) {$O$};
-
-\coordinate (Z) at (2.2,1.8);
-\coordinate (Zbar) at (2.2,-1.8);
-\coordinate (A) at (2.2,0);
-
-\draw[upper, projection] (Z) -- (A);
-\draw[lower, projection] (Zbar) -- (A);
-
-\draw[upper, projection] (0,1.8) -- (Z);
-\draw[lower, projection] (0,-1.8) -- (Zbar);
-
-\fill[upper] (Z) circle (3pt);
-\fill[lower] (Zbar) circle (3pt);
-\fill (A) circle (2pt);
-
-\node[upper, above right=3pt] at (Z)
-{$z=a+ib$};
-
-\node[lower, below right=3pt] at (Zbar)
-{$\overline z=a-ib$};
-
-\node[below=5pt] at (A) {$a$};
-\node[left=5pt, upper] at (0,1.8) {$b$};
-\node[left=5pt, lower] at (0,-1.8) {$-b$};
-
-\draw[
-    purple!80!black,
-    thick,
-    <->,
-    bend left=35
-]
-    (4.05,1.25) to (4.05,-1.25);
-
-\node[
-    purple!80!black,
-    align=center,
-    text width=2.5cm
-] at (5.4, 1)
-    {\textit{Reflection}\\[-2pt]
-    \textit{across the}\\[-2pt]
-    \textit{real axis}};
-
-\end{tikzpicture} </script>
-
-</div>
-
-Figure 3: Symmetry about the Real axis. {: .figcaption}
+![Illustration of symmetry about the real axis](/assets/images/fig3-real-axis-symmetry.png)
 
 This also allows us to see that the transformation given by $z \to \overline{z}$ is not a Möbius transformation, as by the same argument as in the introduction we can see that it is anti-holomorphic (it depends solely on $\overline{z}$ and thus reverses the orientation). And more generally, if $T$ is any Möbius transformation that carries the real axis $\mathbb{R}$ into a circle $C$, then we shall refer to the points $w=Tz$ and $w^{*} = T\overline{z}$ as symmetric with respect to the circle $C$. Moreover, this is a relation between $w$, $w^{*}$, and $C$ which doesn't depend on $T$. For if $S$ is any other transformation that carries $\mathbb{R}$ to $C$, then $S^{-1}T$ is a transformation from $\mathbb{R}$ to itself and thus carries the symmetric pair $z$, $\overline{z}$ to a symmetric pair with respect to the real axis, which shows that $w$ and $w^{*}$ are both symmetric with respect to $C$ under $S$, as $w=Sz'$ and $w^*=S\overline{z'}$ (Note that the symmetric pair with respect to the real axis may depend on the transformation $T$).
 
@@ -341,48 +201,7 @@ $$z_3 = \frac{z+z^*}{2}$$
 
 From this, along with the fact that $z_3$ is also the closest point to $z$ (from the first observation), we conclude that $C$ is the perpendicular bisector of the line segment joining $z$ and $z^*$.
 
-<div class="tikz-figure"> <script type="text/tikz" data-tex-packages='{"amsmath":""}' data-tikz-libraries="angles,quotes,calc,arrows.meta,intersections,positioning,decorations.markings"> \begin{tikzpicture}[>=Stealth]
-\def\ang{30}
-\coordinate (O)  at (0,0);
-\coordinate (M)  at (5,3);
-\coordinate (z)  at ($(M)+(\ang+90:2)$);
-\coordinate (zs) at ($(M)+(\ang-90:2)$);
-\coordinate (A)  at ($(M)+(\ang+180:5.5)$);
-\coordinate (B)  at ($(M)+(\ang:3.5)$);
-
-\draw[step=1,gray!25,very thin] (-1,-1) grid (9,6);
-\draw[->] (-1.3,0) -- (9.4,0) node[right] {$\mathrm{Re}(z)$};
-\draw[->] (0,-1.3) -- (0,6.4) node[above] {$\mathrm{Im}(z)$};
-\node[below left] at (O) {$O$};
-
-\draw[black, thick] (A) -- (B) node[above left] {$C$};
-
-\draw[dashed, gray!70!black] (z) -- (zs);
-\path[decoration={markings,
-        mark=at position 0.25 with {\draw[solid,gray!70!black] (0,-2.5pt) -- (0,2.5pt);},
-        mark=at position 0.75 with {\draw[solid,gray!70!black] (0,-2.5pt) -- (0,2.5pt);}},
-      postaction=decorate] (z) -- (zs);
-
-\path (z) -- (M)  node[midway, left=2pt]  {\small $d$};
-\path (M) -- (zs) node[midway, right=2pt] {\small $d$};
-
-\pic[draw=gray!70!black, angle radius=3mm] {right angle=B--M--z};
-
-\fill[blue!80!black]  (z)  circle (2.2pt) node[above left]  {$z$};
-\fill[red!80!black]   (zs) circle (2.2pt) node[below right] {$z^{*}$};
-\fill[violet]         (M)  circle (2pt);
-
-\draw[violet!60, thin] (M) -- (6.5,2.4);
-\node[violet, anchor=west] at (6.5,2.4) {$z_3=\dfrac{z+z^{*}}{2}$};
-
-\node[gray, font=\small] at (1.9,4.9) {half-plane containing $z$};
-\node[gray, font=\small] at (7.2,0.6) {half-plane containing $z^{*}$};
-
-\end{tikzpicture} </script>
-
-</div>
-
-Figure 4: Symmetry about an arbitrary line $C$. {: .figcaption}
+![Illustration of symmetry about an arbitrary line](/assets/images/fig4-symmetry-line.png)
 
 Consider now a finite circle $C$ with center $a$ and radius $R$. Systematic use of the invariance of the cross ratio allows us to conclude that;
 
@@ -396,27 +215,7 @@ $$(z^*-a)\cdot(\overline{z}-\overline{a}) = R^2$$
 
 So the product $\lvert z^*-a\rvert\cdot\lvert z-a\rvert$ of the distances to the center is $R^2$, and the ratio $\lvert z^*-a\rvert / \lvert z-a\rvert$ is positive, meaning that the points lie on the same half-line from the center $a$. Finally, we note that the symmetric point of $a$ is $\infty$.
 
-<div class="tikz-figure"> <script type="text/tikz" data-tex-packages='{"amsmath":""}' data-tikz-libraries="angles,quotes,calc,arrows.meta,intersections,positioning,decorations.markings"> \begin{tikzpicture}[scale=1.2, >=stealth]
-
-\def\r{2} \def\d{3.88} \def\th{37.5} \pgfmathsetmacro{\dz}{\r*\r/\d} \pgfmathsetmacro{\al}{acos(\r/\d)} \pgfmathsetmacro{\ta}{\th+\al} \pgfmathsetmacro{\tb}{\th-\al}
-
-\coordinate (a) at (0,0); \coordinate (zs) at (\th:\d); \coordinate (z) at (\th:\dz); \coordinate (t1) at (\ta:\r); \coordinate (t2) at (\tb:\r);
-
-\draw (a) circle (\r); \node at (160:\r+0.25) {$C$};
-
-\draw ($(t1)!-0.35!(zs)$) -- (zs); \draw ($(t2)!-0.35!(zs)$) -- (zs);
-
-\draw (t1) -- (t2);
-
-\draw (a) -- (zs);
-
-\fill (a) circle (2pt) node[below=3pt] {$a$}; \fill (z) circle (2pt) node[right=3pt, yshift=-2pt] {$z$}; \fill (zs) circle (2pt) node[above right=1pt] {$z^*$}; \fill (t1) circle (2pt); \fill (t2) circle (2pt);
-
-\end{tikzpicture} </script>
-
-</div>
-
-Figure 5: Reflection in a circle. {: .figcaption}
+![Illustration of symmetry about a circle](/assets/images/fig5-circle-reflection.png)
 
 <div class="theorem" markdown="1">
 
@@ -433,5 +232,6 @@ Proof. If either of the two ($C_1$ or $C_2$) is the real axis, then it follows f
 This gives us an alternative way to express a Möbius transformation, for if we want to transform a circle $C_1$ into a circle $C_2$, we can take a point $z_2$ on the circle and a point $z_3$ not on it; then the transformation is given by the relation;
 
 $$(w, w_2, w_3,w_3^*) = (z,z_2,z_3,z_3^*)$$
-References
+
+# References
 Lars Ahlfors, Complex Analysis.
