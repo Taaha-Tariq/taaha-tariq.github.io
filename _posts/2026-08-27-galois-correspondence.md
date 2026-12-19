@@ -2,7 +2,7 @@
 title: "Galois Correspondence and the Insolvability of the General Quintic"
 date: 2026-08-27
 categories: [Mathematics, Algebra]
-tags: ["Galois Theory", "Polynomials", "Field Theory", "Algebra"]
+tags: ["galois theory", "polynomials", "field theory", "algebra"]
 excerpt: "An explanation of the Galois correspondence and its application to the insolvability of the quintic equation."
 math: true
 ---

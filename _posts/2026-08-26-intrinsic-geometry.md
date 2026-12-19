@@ -2,7 +2,7 @@
 title: "Intrinsic Geometry of Surfaces and the Riemannian Metric Tensor"
 date: 2026-08-26
 categories: [Mathematics, Differential Geometry]
-tags: ["Riemannian Geometry", "Metric Tensor", "Curvature", "Differential Geometry"]
+tags: ["riemannian geometry", "metric tensor", "curvature", "differential Geometry"]
 excerpt: "A step-by-step explanation of the intrinsic geometry of surfaces and the Riemannian metric tensor."
 math: true
 ---

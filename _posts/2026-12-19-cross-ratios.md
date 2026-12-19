@@ -4,7 +4,7 @@ title: "Cross Ratios and Symmetries"
 author: "Muhammad Taaha Tariq"
 date: 2026-12-19
 categories: [Mathematics, Geometry, Complex Analysis]
-tags: [cross ratios, symmetries, Möbius transformations, complex analysis, geometry]
+tags: [cross ratios, symmetries, möbius transformations, complex analysis, geometry]
 excerpt: "An exploration of cross ratios and symmetries in the context of Möbius transformations and complex analysis."
 math: true
 ---
@@ -116,14 +116,19 @@ $$\overline{\alpha} = \frac{\overline{b}c - \overline{d}a}{\overline{a}c - \over
 Rewriting $\lvert w\rvert^2 = w\overline{w}$ and completing the square by adding $\lvert\alpha\rvert^2 = \alpha\overline{\alpha}$ to both sides, we obtain;
 
 $$(w + \alpha)(\overline{w} + \overline{\alpha}) = \lvert\alpha\rvert^2 - \frac{b\overline{d} - d\overline{b}}{a\overline{c} - c\overline{a}}$$
+
 $$\lvert w + \alpha\rvert^2 = \frac{(b\overline{c} - d\overline{a})(a\overline{d} - c\overline{b})}{(a\overline{c} - c\overline{a})^2} - \frac{b\overline{d} - d\overline{b}}{a\overline{c} - c\overline{a}}$$
+
 $$= \frac{(b\overline{c} - d\overline{a})(a\overline{d} - c\overline{b}) - (b\overline{d} - d\overline{b})(a\overline{c} - c\overline{a})}{(a\overline{c} - c\overline{a})^2}$$
 
 Expanding the numerator;
 
 $$= (ab\overline{c}\overline{d} - b\overline{b}c\overline{c} - a\overline{a}d\overline{d} + c\overline{a}d\overline{b}) - (ab\overline{c}\overline{d} - \overline{a}bc\overline{d} - a\overline{b}\overline{c}d + c\overline{a}d\overline{b})$$
+
 $$= -(a\overline{a}d\overline{d} - a\overline{b}\overline{c}d - \overline{a}bc\overline{d} + b\overline{b}c\overline{c})$$
+
 $$= -(ad - bc)(\overline{a}\overline{d} - \overline{b}\overline{c})$$
+
 $$= -\lvert ad - bc\rvert^2$$
 
 Since $a\overline{c} - c\overline{a}$ is purely imaginary, $(a\overline{c} - c\overline{a})^2 = -\lvert a\overline{c} - c\overline{a}\rvert^2$. Substituting this back gives;
@@ -197,6 +202,7 @@ $$\frac{z^{\ast}-z_3}{z_2-z_3} = ik$$
 where $k \in \mathbb{R}$. And combining the two equations gives us;
 
 $$z-z_3 = -(z^{\ast}-z_3)$$
+
 $$z_3 = \frac{z+z^{\ast}}{2}$$
 
 From this, along with the fact that $z_3$ is also the closest point to $z$ (from the first observation), we conclude that $C$ is the perpendicular bisector of the line segment joining $z$ and $z^{\ast}$.
@@ -206,9 +212,13 @@ From this, along with the fact that $z_3$ is also the closest point to $z$ (from
 Consider now a finite circle $C$ with center $a$ and radius $R$. Systematic use of the invariance of the cross ratio allows us to conclude that;
 
 $$\overline{(z, z_2, z_3, z_4)} = \overline{(z-a, z_2 - a, z_3 - a, z_4-a)}$$
+
 $$=(\overline{z} - \overline{a}, \frac{R^2}{z_2-a},\frac{R^2}{z_3-a},\frac{R^2}{z_4-a})$$
+
 $$=(\frac{R^2}{\overline{z} - \overline{a}}, z_2-a,z_3-a,z_4-a)$$
+
 $$=(\frac{R^2}{\overline{z} - \overline{a}} + a, z_2,z_3,z_4)$$
+
 This sequence of transformations gives us a way to construct $z^{\ast}$ from $z$, and we see that $z^{\ast} = \frac{R^2}{\overline{z} - \overline{a}} + a$ or that;
 
 $$(z^{\ast}-a)\cdot(\overline{z}-\overline{a}) = R^2$$

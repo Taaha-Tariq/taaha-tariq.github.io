@@ -2,7 +2,7 @@
 title: "Tarjan's Algorithm: Finding Strongly Connected Components"
 date: 2025-08-30
 categories: [Algorithms, Graph Theory]
-tags: [tarjan's algorithm, strongly connected components, SCC, graph, DFS]
+tags: [tarjan's algorithm, strongly connected components, graph, dfs]
 excerpt: "A step-by-step explanation of Tarjan's Algorithm for finding strongly connected components in directed graphs, with math and examples."
 math: true
 ---

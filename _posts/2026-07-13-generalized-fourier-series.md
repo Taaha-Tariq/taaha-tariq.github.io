@@ -2,7 +2,7 @@
 title: "Generalized Fourier Series and Mean Convergence"
 date: 2026-07-13
 categories: [Mathematics, Analysis]
-tags: [Fourier series, mean convergence, orthonormal functions, least-squares approximation]
+tags: [fourier series, mean convergence, orthonormal functions, least-squares approximation]
 excerpt: "A step-by-step explanation of the generalized Fourier Series and its mean convergence properties."
 math: true
 ---
