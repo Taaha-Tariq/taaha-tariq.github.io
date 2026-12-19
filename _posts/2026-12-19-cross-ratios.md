@@ -103,7 +103,7 @@ If $a\overline{c} - c\overline{a} = 0$, then $a\overline{d} - c\overline{b}$ can
 
 $$\overline{a}(ad-bc) = a(\overline{a}d) - (\overline{a}c)b = a(\overline{c}b) - (a\overline{c})b = 0$$
 
-). And so the equation takes the general form $aw+b\overline{w}+ c = 0$, which is the general equation of a straight line.
+). And so the equation takes the form of a straight line.
 
 Now, for the case when $a\overline{c} - c\overline{a} \ne 0$, then we divide both sides by it to get;
 
@@ -168,38 +168,38 @@ The points $z$ and $\overline{z}$ are symmetric with respect to the real axis. F
 
 ![Illustration of symmetry about the real axis](/assets/images/fig3-real-axis-symmetry.png)
 
-This also allows us to see that the transformation given by $z \to \overline{z}$ is not a Möbius transformation, as by the same argument as in the introduction we can see that it is anti-holomorphic (it depends solely on $\overline{z}$ and thus reverses the orientation). And more generally, if $T$ is any Möbius transformation that carries the real axis $\mathbb{R}$ into a circle $C$, then we shall refer to the points $w=Tz$ and $w^{*} = T\overline{z}$ as symmetric with respect to the circle $C$. Moreover, this is a relation between $w$, $w^{*}$, and $C$ which doesn't depend on $T$. For if $S$ is any other transformation that carries $\mathbb{R}$ to $C$, then $S^{-1}T$ is a transformation from $\mathbb{R}$ to itself and thus carries the symmetric pair $z$, $\overline{z}$ to a symmetric pair with respect to the real axis, which shows that $w$ and $w^{*}$ are both symmetric with respect to $C$ under $S$, as $w=Sz'$ and $w^*=S\overline{z'}$ (Note that the symmetric pair with respect to the real axis may depend on the transformation $T$).
+This also allows us to see that the transformation given by $z \to \overline{z}$ is not a Möbius transformation, as by the same argument as in the introduction we can see that it is anti-holomorphic (it depends solely on $\overline{z}$ and thus reverses the orientation). And more generally, if $T$ is any Möbius transformation that carries the real axis $\mathbb{R}$ into a circle $C$, then we shall refer to the points $w=Tz$ and $w^{\ast} = T\overline{z}$ as symmetric with respect to the circle $C$. Moreover, this is a relation between $w$, $w^{\ast}$, and $C$ which doesn't depend on $T$. For if $S$ is any other transformation that carries $\mathbb{R}$ to $C$, then $S^{-1}T$ is a transformation from $\mathbb{R}$ to itself and thus carries the symmetric pair $z$, $\overline{z}$ to a symmetric pair with respect to the real axis, which shows that $w$ and $w^{\ast}$ are both symmetric with respect to $C$ under $S$, as $w=Sz'$ and $w^{\ast}=S\overline{z'}$ (Note that the symmetric pair with respect to the real axis may depend on the transformation $T$).
 
 <div class="definition" markdown="1">
 
-Definition 3.1. The points $z$ and $z^*$ are said to be symmetric with respect to the circle $C$ through $z_2$, $z_3$, and $z_4$ if and only if $(z^{*}, z_2, z_3, z_4) = \overline{(z,z_2,z_3,z_4)}$.
+Definition 3.1. The points $z$ and $z^{\ast}$ are said to be symmetric with respect to the circle $C$ through $z_2$, $z_3$, and $z_4$ if and only if $(z^{{\ast}}, z_2, z_3, z_4) = \overline{(z,z_2,z_3,z_4)}$.
 
 </div>
 
-From this, it is clear that the points on $C$ and only those are symmetric with respect to themselves. Also, a mapping (to distinguish it from the transformations that we have referred to till now) from $w$ to $w^*$ is a one-to-one correspondence and is called a reflection with respect to $C$, and we can see that this mapping is anti-holomorphic, for if $S$ maps $w$ to $w^*$, then;
+From this, it is clear that the points on $C$ and only those are symmetric with respect to themselves. Also, a mapping (to distinguish it from the transformations that we have referred to till now) from $w$ to $w^{\ast}$ is a one-to-one correspondence and is called a reflection with respect to $C$, and we can see that this mapping is anti-holomorphic, for if $S$ maps $w$ to $w^{\ast}$, then;
 
-$$S(w) = w^* = T(\overline{z}) = T(\overline{T^{-1}(w)})$$
+$$S(w) = w^{\ast} = T(\overline{z}) = T(\overline{T^{-1}(w)})$$
 
 where $T$ is any Möbius transformation that maps the real axis to $C$, and since both $T$ and its inverse are holomorphic, the conjugation reverses the orientation. Moreover, reflection is self-inverting (an involution) as $S(S(w)) = w$.
 
 Now, we will proceed with some of the geometrical consequences of the definition of symmetry. First, let's consider $C$ to be a straight line, then we can take $z_4$ to be $\infty$, and the condition of symmetry becomes;
 
-$$\frac{z^*-z_3}{z_2-z_3} = \frac{\overline{z} - \overline{z_3}}{\overline{z_2}-\overline{z_3}}$$
+$$\frac{z^{\ast}-z_3}{z_2-z_3} = \frac{\overline{z} - \overline{z_3}}{\overline{z_2}-\overline{z_3}}$$
 
-Taking the absolute value, we get $\lvert z^* - z_3\rvert=\lvert z-z_3\rvert$, which means that all points on the line $C$ are equidistant from both $z$ and $z^*$. We further have, from the same relation;
+Taking the absolute value, we get $\lvert z^{\ast} - z_3\rvert=\lvert z-z_3\rvert$, which means that all points on the line $C$ are equidistant from both $z$ and $z^{\ast}$. We further have, from the same relation;
 
-$$\text{Im}\frac{z^*-z_3}{z_2-z_3} = -\text{Im}\frac{z-z_3}{z_2-z_3}$$
+$$\text{Im}\frac{z^{\ast}-z_3}{z_2-z_3} = -\text{Im}\frac{z-z_3}{z_2-z_3}$$
 
-So, the two points are in the opposite half-planes determined by the line $C$. Moreover, if we consider the closest point on the line $C$ to $z^*$, and take it as $z_3$ (we know from geometry that it's gonna be the perpendicular projection of the point on the line), then we see that;
+So, the two points are in the opposite half-planes determined by the line $C$. Moreover, if we consider the closest point on the line $C$ to $z^{\ast}$, and take it as $z_3$ (we know from geometry that it's gonna be the perpendicular projection of the point on the line), then we see that;
 
-$$\frac{z^*-z_3}{z_2-z_3} = ik$$
+$$\frac{z^{\ast}-z_3}{z_2-z_3} = ik$$
 
 where $k \in \mathbb{R}$. And combining the two equations gives us;
 
-$$z-z_3 = -(z^*-z_3)$$
-$$z_3 = \frac{z+z^*}{2}$$
+$$z-z_3 = -(z^{\ast}-z_3)$$
+$$z_3 = \frac{z+z^{\ast}}{2}$$
 
-From this, along with the fact that $z_3$ is also the closest point to $z$ (from the first observation), we conclude that $C$ is the perpendicular bisector of the line segment joining $z$ and $z^*$.
+From this, along with the fact that $z_3$ is also the closest point to $z$ (from the first observation), we conclude that $C$ is the perpendicular bisector of the line segment joining $z$ and $z^{\ast}$.
 
 ![Illustration of symmetry about an arbitrary line](/assets/images/fig4-symmetry-line.png)
 
@@ -209,11 +209,11 @@ $$\overline{(z, z_2, z_3, z_4)} = \overline{(z-a, z_2 - a, z_3 - a, z_4-a)}$$
 $$=(\overline{z} - \overline{a}, \frac{R^2}{z_2-a},\frac{R^2}{z_3-a},\frac{R^2}{z_4-a})$$
 $$=(\frac{R^2}{\overline{z} - \overline{a}}, z_2-a,z_3-a,z_4-a)$$
 $$=(\frac{R^2}{\overline{z} - \overline{a}} + a, z_2,z_3,z_4)$$
-This sequence of transformations gives us a way to construct $z^*$ from $z$, and we see that $z^* = \frac{R^2}{\overline{z} - \overline{a}} + a$ or that;
+This sequence of transformations gives us a way to construct $z^{\ast}$ from $z$, and we see that $z^{\ast} = \frac{R^2}{\overline{z} - \overline{a}} + a$ or that;
 
-$$(z^*-a)\cdot(\overline{z}-\overline{a}) = R^2$$
+$$(z^{\ast}-a)\cdot(\overline{z}-\overline{a}) = R^2$$
 
-So the product $\lvert z^*-a\rvert\cdot\lvert z-a\rvert$ of the distances to the center is $R^2$, and the ratio $\lvert z^*-a\rvert / \lvert z-a\rvert$ is positive, meaning that the points lie on the same half-line from the center $a$. Finally, we note that the symmetric point of $a$ is $\infty$.
+So the product $\lvert z^{\ast}-a\rvert\cdot\lvert z-a\rvert$ of the distances to the center is $R^2$, and the ratio $\lvert z^{\ast}-a\rvert / \lvert z-a\rvert$ is positive, meaning that the points lie on the same half-line from the center $a$. Finally, we note that the symmetric point of $a$ is $\infty$.
 
 ![Illustration of symmetry about a circle](/assets/images/fig5-circle-reflection.png)
 
@@ -231,7 +231,7 @@ Proof. If either of the two ($C_1$ or $C_2$) is the real axis, then it follows f
 
 This gives us an alternative way to express a Möbius transformation, for if we want to transform a circle $C_1$ into a circle $C_2$, we can take a point $z_2$ on the circle and a point $z_3$ not on it; then the transformation is given by the relation;
 
-$$(w, w_2, w_3,w_3^*) = (z,z_2,z_3,z_3^*)$$
+$$(w, w_2, w_3,w_3^{\ast}) = (z,z_2,z_3,z_3^{\ast})$$
 
 # References
 Lars Ahlfors, Complex Analysis.
